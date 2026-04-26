@@ -1,0 +1,9 @@
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Modbus\bin\Debug\Modbus.dll
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Modbus\bin\Debug\Modbus.pdb
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Modbus\bin\Debug\Common.dll
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Modbus\bin\Debug\Common.pdb
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Modbus\obj\Debug\Modbus.csproj.AssemblyReference.cache
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Modbus\obj\Debug\Modbus.csproj.CoreCompileInputs.cache
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Modbus\obj\Debug\Modbus.csproj.Up2Date
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Modbus\obj\Debug\Modbus.dll
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Modbus\obj\Debug\Modbus.pdb

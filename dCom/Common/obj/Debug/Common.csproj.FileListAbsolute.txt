@@ -1,0 +1,11 @@
+C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\Common\bin\Debug\Common.dll
+C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\Common\bin\Debug\Common.pdb
+C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\Common\obj\Debug\Common.dll
+C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\Common\obj\Debug\Common.pdb
+C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\Common\obj\Debug\Common.csprojResolveAssemblyReference.cache
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Common\bin\Debug\Common.dll
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Common\bin\Debug\Common.pdb
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Common\obj\Debug\Common.csproj.AssemblyReference.cache
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Common\obj\Debug\Common.dll
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\Common\obj\Debug\Common.pdb

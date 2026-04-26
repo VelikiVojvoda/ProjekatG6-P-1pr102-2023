@@ -1,0 +1,17 @@
+C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\ProcessingModule\obj\Debug\ProcessingModule.csprojResolveAssemblyReference.cache
+C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\ProcessingModule\bin\Debug\ProcessingModule.dll
+C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\ProcessingModule\bin\Debug\ProcessingModule.pdb
+C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\ProcessingModule\bin\Debug\Common.dll
+C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\ProcessingModule\bin\Debug\Modbus.dll
+C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\ProcessingModule\bin\Debug\Common.pdb
+C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\ProcessingModule\obj\Debug\ProcessingModule.dll
+C:\Users\Racunar1\Desktop\Ognjen\SCADA\dCom\ProcessingModule\obj\Debug\ProcessingModule.pdb
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\ProcessingModule\bin\Debug\ProcessingModule.dll
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\ProcessingModule\bin\Debug\ProcessingModule.pdb
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\ProcessingModule\bin\Debug\Common.dll
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\ProcessingModule\bin\Debug\Common.pdb
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\ProcessingModule\obj\Debug\ProcessingModule.csproj.AssemblyReference.cache
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\ProcessingModule\obj\Debug\ProcessingModule.csproj.CoreCompileInputs.cache
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\ProcessingModule\obj\Debug\Processi.B4D6C848.Up2Date
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\ProcessingModule\obj\Debug\ProcessingModule.dll
+D:\FTN\FTN 3. god\AUS\Projekat\dCom\ProcessingModule\obj\Debug\ProcessingModule.pdb
